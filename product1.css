@@ -1,0 +1,77 @@
+            body {
+                background-image: url(1.webp);
+                background-size: 50% auto;
+                background-position: center;
+                background-repeat: space;
+                background-attachment: fixed;
+            }
+
+            ul {
+                margin-top: 0px;
+                margin-bottom: 0px;
+                height: 60px;
+            }
+
+            li,
+            .link {
+
+                height: 25px;
+                margin: 20px;
+                list-style: none;
+                display: inline-block;
+                font: bold 15px tahoma;
+                color: black;
+                margin-top: 5px;
+                margin-bottom: 0px;
+                vertical-align: top;
+                text-decoration: none;
+
+            }
+
+            li:hover {
+                cursor: pointer;
+                color: lightskyblue;
+            }
+
+            li:active {
+                color: darkmagenta
+            }
+
+            ul li:first-child {
+                margin-right: 850px;
+                text-align: left;
+            }
+
+            * {
+
+                margin: 0;
+            }
+
+            .home-image {
+                width: 50px;
+            }
+
+            .details-container {
+                background-color: rgb(178, 213, 234);
+                text-align: center;
+                margin: 20px auto;
+                margin-top: 30px;
+                width: 400px;
+                height: 450px;
+                border-radius: 20px;
+            }
+
+            .details-image {
+                margin-top: 15px;
+                margin-bottom: 15px;
+                width: 250px;
+            }
+
+            p {
+                margin-top: 7px;
+                font-size: 20px;
+            }
+
+            .whatsapp {
+                width: 75px;
+            }

@@ -1,0 +1,51 @@
+body {
+    background-image: url(1.webp);
+    background-size: 50% auto;
+    background-position: center;
+    background-repeat: space;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: tahoma, Arial, sans-serif;
+}
+
+.nav {
+    margin: 0;
+    padding: 10px 20px;
+    list-style: none;
+}
+
+.nav li {
+    display: inline-block;
+}
+
+.link {
+    height: 25px;
+    margin: 20px;
+    font: bold 15px tahoma;
+    color: black;
+    text-decoration: none;
+}
+
+.link:hover {
+    cursor: pointer;
+    color: lightskyblue;
+}
+
+.link:active {
+    color: darkmagenta;
+}
+
+.nav li:first-child {
+    margin-right: 1100px;
+}
+
+.home-image {
+    width: 50px;
+}
+
+.contact-container {
+    background-color: rgb(178, 213, 234);
+    width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}

@@ -1,0 +1,92 @@
+       ul {
+           margin-top: 0px;
+           margin-bottom: 0px;
+           height: 60px;
+           background-color: gray;
+       }
+
+       .home-image {
+           width: 50px;
+       }
+
+       li,
+       .link {
+
+           height: 25px;
+           margin: 20px;
+           list-style-type: decimal;
+           list-style-type: lower-roman;
+           /* list-style-position: inside; */
+           list-style-image: url(../images/5.png);
+           list-style: none;
+           display: inline-block;
+           font: bold 15px tahoma;
+           color: black;
+           font-size: medium;
+           margin-top: 5px;
+           margin-bottom: 0px;
+           background-color: gray;
+           display: inline-block;
+           vertical-align: top;
+           text-decoration: none;
+
+       }
+
+       body {
+           background-color: gray;
+       }
+
+       li:hover {
+           cursor: pointer;
+           color: lightskyblue;
+       }
+
+       li:active {
+           color: darkmagenta
+       }
+
+       ul li:first-child {
+           margin-right: 850px;
+           text-align: left;
+       }
+
+       * {
+
+           margin: 0;
+       }
+
+
+
+       .link-container {
+           display: inline-block;
+           text-decoration: none;
+           color: inherit;
+       }
+
+       .product {
+           display: inline-block;
+           width: 250px;
+           height: 270px;
+           margin-left: 30px;
+           margin-top: 10px;
+           vertical-align: top;
+       }
+
+       .product-image {
+           margin-top: 20px;
+           width: 250px;
+       }
+
+       .product-info {
+           vertical-align: bottom;
+           margin-bottom: 10px;
+       }
+
+       .product-title {
+           vertical-align: bottom;
+           text-align: center;
+           font-weight: bold;
+           margin-top: 50px;
+           margin-bottom: 10px;
+           font-size: large;
+       }

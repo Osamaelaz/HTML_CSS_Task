@@ -1,0 +1,73 @@
+ body {
+    background-image: url(1.webp);
+    background-size: 50% auto;
+    background-position: center;
+    background-repeat: space;
+    background-attachment: fixed;
+ }
+
+ table {
+
+    background-color: rgb(213, 211, 211);
+    text-align: center;
+    margin: 10px auto;
+    width: 300px;
+    height: 400px;
+    border-radius: 15%;
+
+ }
+
+ th {
+    font: bold 17px tahoma;
+    color: white;
+ }
+
+ input[type="text"],
+ input[type='password'] {
+    border: 0;
+    outline: 0;
+    background-color: rgb(213, 211, 211);
+    border-bottom: 2px solid black;
+    width: 75%;
+
+    margin-bottom: 0px;
+ }
+
+ input[type='link'] {
+    background-color: rgb(213, 211, 211);
+    border: none;
+    text-decoration-line: underline;
+    color: rgb(75, 99, 208);
+ }
+
+ input[type="email"]:focus,
+ input[type='password']:focus,
+ input[type="email"]:active,
+ input[type='password']:active {
+    border-bottom: 2px solid lightskyblue
+ }
+
+ input[type='button'] {
+    width: 80px;
+    height: 40px;
+    font: bold 15px tahoma;
+    border: none;
+    background-color: rgb(119, 141, 237);
+    color: white;
+    border-radius: 10px;
+ }
+
+ input[type='button']:hover {
+    cursor: pointer;
+    background-color: lightskyblue;
+ }
+
+ .userImage {
+    height: 40px;
+    margin-bottom: 0px;
+ }
+
+ .passImage {
+    height: 40px;
+    margin-bottom: 0px;
+ }
